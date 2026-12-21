@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hilda Yi | About</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="resume.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <a class="site-name" href="index.html">Hilda Yi</a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="mode-button" type="button" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <main id="main" class="about" tabindex="-1">
+    <h1>
+      <span class="title-line" aria-hidden="true"></span>
+      <span class="title-label">About me</span>
+      <span class="title-line" aria-hidden="true"></span>
+    </h1>
+    <div class="about-intro">
+      <img src="images/chinatown-portrait-1x.jpg" 
+      srcset="images/chinatown-portrait-1x.jpg 1x, 
+      images/chinatown-portrait-2x.jpg 2x, images/chinatown-portrait-3x.jpg 
+      3x" width="300" height="400" alt="Hilda Yi standing in the streets of Chinatown">
+      <section>
+        <h2>Hey! I’m Hilda</h2>
+        <p>I’m a senior at New York University studying sociology and web programming. I’m curious about how people connect and how institutions shape our everyday lives.</p>
+        <p>I aim to be an all-rounder who converges human and technological elements together, and I strongly believe flexibility is the key to innovative problem-solving</p>
+        <a href="#video">If I'm not in front of a screen, I'm at my favorite park ↓</a>
+      </section>
+      <aside aria-label="Quick facts">
+        <dl>
+          <div><dt>Based in</dt><dd>NYC</dd></div>
+          <div><dt>School</dt><dd>NYU</dd></div>
+          <div class="full-row"><dt>Major</dt><dd>Sociology</dd></div>
+          <div class="full-row"><dt>Minor</dt><dd>Web Programming &amp; Applications</dd></div>
+          <div class="full-row"><dt>MBTI</dt><dd><cite>ENFP</cite></dd></div>
+          <div class="full-row"><dt>On repeat</dt><dd>Wes Anderson - Alex Lahey</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="about-life">
+      <h2><span>Outside</span> of school</h2>
+      <div class="two-columns">
+        <div>
+          <p>I love drawing, playing the guitar, making thematic playlists, and watching films. One of my favorite films is <em>Decision to Leave</em> (2022).</p>
+          <p>I also love being active. i like going for intensive walks around the city and I also like to go hiking. My most recent hike was at the Cold Springs trail.</p>
+        </div>
+        <figure>
+          <img src="images/coldspring-800.jpg"
+               srcset="images/coldspring-400.jpg 400w,
+                       images/coldspring-800.jpg 800w,
+                       images/coldspring-1440.jpg 1440w"
+               sizes="(min-width: 1000px) 362px, (min-width: 768px) calc(40vw - 38.4px), calc(100vw - 48px)"
+               width="800" height="600" alt="A scenic view from the Cold Springs trail">
+          <figcaption>Cold Springs Trail, NY</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="media-section" id="video">
+      <h2>Where I spend my time</h2>
+      <p>A peaceful moment in my favorite park: Riverside Park in New York City.</p>
+      <video controls preload="metadata" width="640" height="360" aria-label="Video of Hilda Yi's Favorite Park: Riverside Park in New York City">
+        <source src="media/riverside-park1.mp4" type="video/mp4">
+        Your browser does not support embedded video. <a href="media/riverside-park1.mp4">Download the Riverside Park video.</a>
+      </video>
+      <details>
+        <summary>Read the video description</summary>
+        <p>The video shows the trees swaying in the breeze. Then the camera pans to show the park's landscape. There is audio, you can hear birds chirping, sirens whirring.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hilda Yi</p>
+    <p><a href="contact.html">Get in touch</a></p>
+  </footer>
+</body>
+</html>
